@@ -35,3 +35,18 @@
 @media(max-width:1100px){.team-section .athlete-split{grid-template-columns:1fr;gap:36px}.team-section .athlete-split>div+div{border-left:0;border-top:1px solid var(--line);padding:36px 0 0}.team-card-body{grid-template-columns:minmax(0,1fr) 220px;gap:32px}}
 @media(max-width:520px){.team-card-body{grid-template-columns:minmax(0,1fr) 120px;gap:16px}.team-card-body .plain-list li{font-size:16px}.team-card-photo{margin-top:5px}}
 @media(max-width:360px){.team-card-body{grid-template-columns:1fr}.team-card-photo{width:160px}}
+
+/* Welcoming practice imagery and Wayne's stress reflection. */
+.welcome-section{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center;padding-block:12px 72px}
+.eyebrow{font:700 12px/1.5 var(--sans);letter-spacing:.15em;text-transform:uppercase;color:var(--dark-gold)}
+.welcome-copy h2{font-size:clamp(38px,3.8vw,56px);margin:16px 0 24px}
+.welcome-copy p+p{margin-top:18px}.welcome-copy .text-link{margin-top:24px}
+.welcome-section img{display:block;width:100%;height:auto}
+.stress-reflection{text-align:left}.stress-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}
+.stress-heading .eyebrow{color:var(--gold);font-size:12px;margin:0 0 20px}
+.stress-heading h2{font-size:clamp(44px,4.8vw,70px);margin:0}
+.stress-heading blockquote{font:italic 30px/1.3 var(--serif);color:var(--gold);border-left:1px solid var(--gold);margin:32px 0 0;padding-left:24px;max-width:360px}
+.stress-reading p{font-size:19px;margin:0;max-width:720px}.stress-reading p+p{margin-top:24px}
+.stress-reading .coping-promise{border-top:1px solid #627087;padding-top:24px;color:var(--white)}
+@media(max-width:900px){.welcome-section{grid-template-columns:1fr;gap:30px;padding-bottom:56px}.welcome-copy{max-width:700px}.welcome-copy h2{font-size:48px}.stress-layout{grid-template-columns:1fr;gap:36px}.stress-heading h2{font-size:54px}.stress-heading blockquote{max-width:560px}.stress-reading p{max-width:none}}
+@media(max-width:600px){.welcome-section{padding-bottom:44px}.welcome-copy h2{font-size:40px}.stress-heading h2{font-size:44px}.stress-heading blockquote{font-size:27px}.stress-reading p{font-size:17px}.stress-reflection .stress-heading .eyebrow{font-size:11px}}
